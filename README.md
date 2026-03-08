@@ -6,7 +6,7 @@ I'm Denis Karabarin - Data Scientist and Analyst with 5+ years of experience in 
 
 - 🔭 **Currently working on**: ML projects in computer vision, NLP, and classical machine learning
 - 🌱 **Currently learning**: Advanced ML techniques and MLOps practices
-- 💼 **Looking for**: Data Scientist/Analyst positions (remote, part-time 15-20 hours/week)
+- 💼 **Looking for**: Data Scientist/Analyst positions (remote, part-time 30+ hours/week)
 - 📫 **How to reach me**: 
   - Email: luffy1992@yandex.ru
   - Phone: +7 (913) 5576265
