@@ -15,7 +15,7 @@ I'm Denis Karabarin - Data Scientist and Analyst with 5+ years of experience in 
 ### 🛠 Technical Skills
 
 **Programming & Databases:**
-- Python, SQL, C++
+- Python, SQL
 - PostgreSQL, Redis, Microsoft Access, SQL Server
 
 **ML Frameworks & Libraries:**
